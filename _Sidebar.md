@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [Home](Home)
+- [Home](home.md)
 - [Project 1](#projects/project_1)
   - [Document 1](#projects/project_1/document_1)
   - [Document 2](#projects/project_1/document_2)

@@ -1,1 +1,1 @@
-![snaic_logo](https://github.com/user-attachments/assets/c11cae05-b853-4cb9-8290-ab7019097b99)
+![snaic_logo_footer](https://github.com/user-attachments/assets/1347f666-9985-4862-b97c-e94852201bc7)

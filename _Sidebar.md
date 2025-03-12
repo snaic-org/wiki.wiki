@@ -1,9 +1,18 @@
-1. [Home](Home.md)  
-2. Projects    
-  > [Test Project-1](projects/test_project_1.md)   
-  > Test Project-2
-    * [Doc 1](projects/test_project_2/doc_1.md)  
-    * [Doc 2](projects/test_project_2/doc_2.md)     
-  > [Test Project-3](projects/test_project_3.md)    
+# Table of Contents
 
- 
+- [Home](Home)
+- [Getting Started](#getting-started)
+  - [Installation](#installation)
+  - [Configuration](#configuration)
+- [Features](#features)
+  - [Feature 1](#feature-1)
+    - [Sub-feature 1.1](#sub-feature-11)
+    - [Sub-feature 1.2](#sub-feature-12)
+  - [Feature 2](#feature-2)
+- [Advanced Topics](#advanced-topics)
+  - [Topic 1](#topic-1)
+  - [Topic 2](#topic-2)
+    - [Sub-topic 2.1](#sub-topic-21)
+    - [Sub-topic 2.2](#sub-topic-22)
+- [FAQs](#faqs)
+- [Contributing](#contributing)
